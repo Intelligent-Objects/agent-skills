@@ -1,0 +1,18 @@
+name: Skill suggestion
+description: Suggest a skill or a change to chat-reply-style.
+title: "skill: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: reply
+    attributes:
+      label: The reply you want
+      description: Show a before and an after if you can.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs here
+    validations:
+      required: true

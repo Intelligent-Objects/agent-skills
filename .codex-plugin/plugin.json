@@ -1,0 +1,8 @@
+{
+  "name": "intelligent-objects-agent-skills",
+  "displayName": "Intelligent Objects agent skills",
+  "version": "1.0.0",
+  "description": "Answer-first reply style for coding agents. Open with the answer, one idea per line, one question at the end.",
+  "license": "MIT",
+  "skills": "./skills/"
+}

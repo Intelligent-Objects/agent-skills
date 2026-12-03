@@ -1,10 +1,10 @@
 ---
-name: chat-reply-style
+name: reply-style
 description: >
-  Formats chat replies and agent summaries: answer first, one idea
-  per line, one question at the end. Use for chat replies, status
-  updates, bug explanations, yes-or-no decisions, and agent final
-  summaries.
+  Formats chat replies and messages: answer first, one idea per
+  line, one question at the end. Use for chat replies, messages,
+  status updates, bug explanations, yes-or-no decisions, and agent
+  final summaries.
 license: MIT
 compatibility: Cursor, Claude Code, and Codex
 metadata:

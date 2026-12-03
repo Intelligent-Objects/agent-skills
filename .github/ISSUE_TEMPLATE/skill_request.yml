@@ -1,5 +1,5 @@
 name: Skill suggestion
-description: Suggest a skill or a change to chat-reply-style.
+description: Suggest a skill or a change to reply-style.
 title: "skill: "
 labels: ["enhancement"]
 body:

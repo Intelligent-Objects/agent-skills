@@ -3,9 +3,9 @@
 Public Intelligent Objects READMEs open the same way.
 
 1. A centered mark. 64px on the repository README, 40px on a skill README.
-2. A centered title. The repository title on the root README. The skill name on a skill README.
-3. One tagline. Name the skill and the promise in that line, so a hero that says "Answer first." and a skill named `chat-reply-style` read as one story.
-4. The hero image, then the badges. A skill README skips the hero.
+2. The first rule as the centered headline. For `reply-style` that line is "Answer first."
+3. The skill name on the next line, then one short line for the rest of the rules.
+4. The hero image, then the badges. A skill README skips the hero. The hero already says "Answer first." and "reply-style", so leave the image when the name matches.
 5. The rest of the page.
 
 ## Mark files

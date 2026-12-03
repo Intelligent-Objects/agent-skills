@@ -1,6 +1,6 @@
 # Examples
 
-Three replies, before and after `chat-reply-style`. The same three are in `SKILL.md` so the agent sees them.
+Three replies, before and after `reply-style`. The same three are in `SKILL.md` so the agent sees them.
 
 ## Status update
 

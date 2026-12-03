@@ -7,14 +7,16 @@
   </a>
 </p>
 
-<h1 align="center">chat-reply-style</h1>
+<h1 align="center">Answer first.</h1>
 
-<p align="center">Answer first. One idea per line. One question at the end.</p>
+<p align="center"><code>reply-style</code></p>
+
+<p align="center">One idea per line. One question at the end.</p>
 
 Formats chat replies and agent final summaries. The repository [README](../../README.md) lists the install paths. Worked replies are in [examples.md](examples.md).
 
 ## Install
 
 ```bash
-npx skills add Intelligent-Objects/agent-skills --skill chat-reply-style
+npx skills add Intelligent-Objects/agent-skills --skill reply-style
 ```

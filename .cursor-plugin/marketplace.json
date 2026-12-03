@@ -10,7 +10,7 @@
     {
       "name": "intelligent-objects-agent-skills",
       "source": "./",
-      "description": "Answer-first reply style for coding agents. Open with the answer, one idea per line, one question at the end."
+      "description": "reply-style for coding agents. Answer first, one idea per line, one question at the end."
     }
   ]
 }

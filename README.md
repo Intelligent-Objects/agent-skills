@@ -7,12 +7,14 @@
   </a>
 </p>
 
-<h1 align="center">Agent skills</h1>
+<h1 align="center">Answer first.</h1>
 
-<p align="center"><code>chat-reply-style</code> answers first: one idea per line, one question at the end.</p>
+<p align="center"><code>reply-style</code></p>
+
+<p align="center">One idea per line. One question at the end.</p>
 
 <p align="center">
-  <img alt="Before and after chat-reply-style. The card headline is Answer first." src="assets/social-card-before-after-1920x1080-v3c.png" width="880">
+  <img alt="Before and after reply-style. The card headline is Answer first." src="assets/social-card-before-after-1920x1080-v3c.png" width="880">
 </p>
 
 <p align="center">
@@ -22,21 +24,21 @@
   <img alt="Works with Codex" src="https://img.shields.io/badge/Codex-works%20with-111111.svg">
 </p>
 
-Open-source skills for coding agents. Each skill is one folder with a `SKILL.md`. Start with [chat-reply-style](skills/chat-reply-style/SKILL.md).
+Open-source skills for coding agents. Each skill is one folder with a `SKILL.md`. Start with [reply-style](skills/reply-style/SKILL.md).
 
 ## Install
 
 From the project where you want the skill:
 
 ```bash
-npx skills add Intelligent-Objects/agent-skills --skill chat-reply-style
+npx skills add Intelligent-Objects/agent-skills --skill reply-style
 ```
 
 Needs Node.js 22.20 or later. Add `-g` for every project on this machine. Add `-a cursor`, `-a claude-code`, or `-a codex` to pick an agent. The command is the [skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md). It works when the account running it can read this repository.
 
 ## Where a copy goes
 
-Copy `skills/chat-reply-style` into one directory the agent already scans. The folder format is the [Agent Skills specification](https://agentskills.io/specification).
+Copy `skills/reply-style` into one directory the agent already scans. The folder format is the [Agent Skills specification](https://agentskills.io/specification).
 
 | Agent | Project | Every project |
 | --- | --- | --- |
@@ -61,9 +63,9 @@ The marketplace name and the plugin name come from [`.claude-plugin/marketplace.
 
 | You say | Skill that fires | What you get |
 | --- | --- | --- |
-| How did the job go? | `chat-reply-style` | The result on the first line, then one fact per line |
-| Why did the build fail? | `chat-reply-style` | The cause first, then the evidence, then one question |
-| Should we ship this? | `chat-reply-style` | Yes or no in the opening line |
+| How did the job go? | `reply-style` | The result on the first line, then one fact per line |
+| Why did the build fail? | `reply-style` | The cause first, then the evidence, then one question |
+| Should we ship this? | `reply-style` | Yes or no in the opening line |
 
 ### Status update
 
@@ -110,7 +112,7 @@ Want the log excerpt?
 
 Comfortable shipping with the copy still open?
 
-More copies live in [`skills/chat-reply-style/examples.md`](skills/chat-reply-style/examples.md).
+More copies live in [`skills/reply-style/examples.md`](skills/reply-style/examples.md).
 
 ## The rules
 
@@ -120,13 +122,13 @@ More copies live in [`skills/chat-reply-style/examples.md`](skills/chat-reply-st
 - One question, at the end, or none.
 - Spoken replies stay plain.
 
-The full instructions are in [`skills/chat-reply-style/SKILL.md`](skills/chat-reply-style/SKILL.md).
+The full instructions are in [`skills/reply-style/SKILL.md`](skills/reply-style/SKILL.md).
 
 ## Skills
 
 | Skill | What it does | Install |
 | --- | --- | --- |
-| [chat-reply-style](skills/chat-reply-style/) | Answer first, one idea per line, one question at the end. Use for chat replies and agent summaries. | `npx skills add Intelligent-Objects/agent-skills --skill chat-reply-style` |
+| [reply-style](skills/reply-style/) | Answer first, one idea per line, one question at the end. Use for chat replies and agent summaries. | `npx skills add Intelligent-Objects/agent-skills --skill reply-style` |
 
 ## Contributing
 

@@ -1,9 +1,10 @@
 ---
 name: chat-reply-style
 description: >
-  Use for every chat reply and every agent final summary.
-  Open with the answer, keep each line scannable, and leave
-  pull-request checklists in their own format.
+  Formats chat replies and agent summaries: answer first, one idea
+  per line, one question at the end. Use for chat replies, status
+  updates, bug explanations, yes-or-no decisions, and agent final
+  summaries.
 license: MIT
 compatibility: Cursor, Claude Code, and Codex
 metadata:

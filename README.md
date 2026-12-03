@@ -1,35 +1,61 @@
-# Agent skills
+<p align="center">
+  <a href="https://github.com/Intelligent-Objects">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/io-mark-on-dark.svg">
+      <img alt="Intelligent Objects" src="assets/readme/io-mark-on-light.svg" width="64" height="64">
+    </picture>
+  </a>
+</p>
 
-**Replies your agent writes that people actually read.**
+<h1 align="center">Agent skills</h1>
 
-![Before and after: the same answer, one of them gets read](assets/social-card-before-after-1920x1080-v3c.png)
+<p align="center"><code>chat-reply-style</code> answers first: one idea per line, one question at the end.</p>
 
-![MIT license](https://img.shields.io/badge/license-MIT-00D0C9.svg)
-![Works with Cursor](https://img.shields.io/badge/Cursor-works%20with-111111.svg)
-![Works with Claude Code](https://img.shields.io/badge/Claude%20Code-works%20with-111111.svg)
-![Works with Codex](https://img.shields.io/badge/Codex-works%20with-111111.svg)
+<p align="center">
+  <img alt="Before and after chat-reply-style. The card headline is Answer first." src="assets/social-card-before-after-1920x1080-v3c.png" width="880">
+</p>
 
-Open-source skills for coding agents. Each skill is one folder with a `SKILL.md`. Start with [chat-reply-style](skills/chat-reply-style/SKILL.md): answer first, one idea per line, one question at the end.
+<p align="center">
+  <img alt="MIT license" src="https://img.shields.io/badge/license-MIT-00D0C9.svg">
+  <img alt="Works with Cursor" src="https://img.shields.io/badge/Cursor-works%20with-111111.svg">
+  <img alt="Works with Claude Code" src="https://img.shields.io/badge/Claude%20Code-works%20with-111111.svg">
+  <img alt="Works with Codex" src="https://img.shields.io/badge/Codex-works%20with-111111.svg">
+</p>
+
+Open-source skills for coding agents. Each skill is one folder with a `SKILL.md`. Start with [chat-reply-style](skills/chat-reply-style/SKILL.md).
 
 ## Install
+
+From the project where you want the skill:
 
 ```bash
 npx skills add Intelligent-Objects/agent-skills --skill chat-reply-style
 ```
 
-## Install for one agent
+Needs Node.js 22.20 or later. Add `-g` for every project on this machine. Add `-a cursor`, `-a claude-code`, or `-a codex` to pick an agent. The command is the [skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md). It works when the account running it can read this repository.
 
-### Cursor
+## Where a copy goes
 
-Copy `skills/chat-reply-style` to `.cursor/skills/chat-reply-style` in a project, or to `~/.cursor/skills/chat-reply-style` for every project. The plugin manifest is [`.cursor-plugin/plugin.json`](.cursor-plugin/plugin.json).
+Copy `skills/chat-reply-style` into one directory the agent already scans. The folder format is the [Agent Skills specification](https://agentskills.io/specification).
 
-### Claude Code
+| Agent | Project | Every project |
+| --- | --- | --- |
+| Cursor | `.agents/skills/` or `.cursor/skills/` | `~/.agents/skills/` or `~/.cursor/skills/` |
+| Claude Code | `.claude/skills/` | `~/.claude/skills/` |
+| Codex | `.agents/skills/` | `~/.agents/skills/` |
 
-Copy the same folder to `.claude/skills/chat-reply-style`, or to `~/.claude/skills/chat-reply-style`. The manifest is [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json).
+Cursor also loads Claude and Codex skill folders. Codex documents the paths in the table ([Build skills](https://developers.openai.com/codex/skills)). Cursor documents both of its paths ([Agent Skills](https://cursor.com/docs/skills)). The skills CLI writes a Cursor or Codex project install to `.agents/skills/`, a Claude Code project install to `.claude/skills/`, and a global Cursor install to `~/.cursor/skills/`.
 
-### Codex
+## Install the plugin
 
-Copy the folder to `.agents/skills/chat-reply-style`, or to `~/.codex/skills/chat-reply-style`. The manifest is [`.codex-plugin/plugin.json`](.codex-plugin/plugin.json).
+Claude Code, from a shell:
+
+```bash
+claude plugin marketplace add Intelligent-Objects/agent-skills
+claude plugin install intelligent-objects-agent-skills@intelligent-objects
+```
+
+The marketplace name and the plugin name come from [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) and [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json). Cursor's manifest is [`.cursor-plugin/plugin.json`](.cursor-plugin/plugin.json). Codex keeps a compatibility manifest at [`.codex-plugin/plugin.json`](.codex-plugin/plugin.json). The portable manifest is [`plugin.json`](plugin.json) at the repository root ([package your plugin](https://developers.openai.com/plugins/build/plugins)).
 
 ## Examples
 
@@ -100,11 +126,11 @@ The full instructions are in [`skills/chat-reply-style/SKILL.md`](skills/chat-re
 
 | Skill | What it does | Install |
 | --- | --- | --- |
-| [chat-reply-style](skills/chat-reply-style/) | Answer first, one idea per line. Use for chat replies and agent summaries. | `npx skills add Intelligent-Objects/agent-skills --skill chat-reply-style` |
+| [chat-reply-style](skills/chat-reply-style/) | Answer first, one idea per line, one question at the end. Use for chat replies and agent summaries. | `npx skills add Intelligent-Objects/agent-skills --skill chat-reply-style` |
 
 ## Contributing
 
-See [`CONTRIBUTING.md`](CONTRIBUTING.md). Pull requests run the public guardrail, the skill frontmatter check, and a Markdown lint.
+See [`CONTRIBUTING.md`](CONTRIBUTING.md). The README header standard is [`docs/readme-standard.md`](docs/readme-standard.md). Pull requests run the public guardrail, the skill frontmatter check, and a Markdown lint.
 
 ## License and trademarks
 

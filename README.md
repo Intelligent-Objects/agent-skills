@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <img alt="MIT license" src="https://img.shields.io/badge/license-MIT-00D0C9.svg">
-  <img alt="Works with Cursor" src="https://img.shields.io/badge/Cursor-works%20with-111111.svg">
-  <img alt="Works with Claude Code" src="https://img.shields.io/badge/Claude%20Code-works%20with-111111.svg">
-  <img alt="Works with Codex" src="https://img.shields.io/badge/Codex-works%20with-111111.svg">
+  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-14b8a6?style=flat&amp;labelColor=111111"></a>
+  <a href="#where-a-copy-goes"><img alt="Works with Cursor" src="https://img.shields.io/badge/Cursor-works%20with-14b8a6?style=flat&amp;labelColor=111111"></a>
+  <a href="#where-a-copy-goes"><img alt="Works with Claude Code" src="https://img.shields.io/badge/Claude%20Code-works%20with-14b8a6?style=flat&amp;labelColor=111111"></a>
+  <a href="#where-a-copy-goes"><img alt="Works with Codex" src="https://img.shields.io/badge/Codex-works%20with-14b8a6?style=flat&amp;labelColor=111111"></a>
 </p>
 
 Open-source skills for coding agents. Each skill is one folder with a `SKILL.md`. Start with [reply-style](skills/reply-style/SKILL.md).

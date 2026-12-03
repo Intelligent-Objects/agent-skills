@@ -10,3 +10,4 @@
 - Install paths match the current Cursor, Claude Code, and Codex directories.
 - Claude Code marketplace manifest, and a portable `plugin.json`.
 - Repository README opens with the hero image. The header standard is `docs/readme-standard.md`.
+- Badges are the MIT license and the three verified agent installs.

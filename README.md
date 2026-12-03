@@ -46,7 +46,7 @@ Copy `skills/reply-style` into one directory the agent already scans. The folder
 | Claude Code | `.claude/skills/` | `~/.claude/skills/` |
 | Codex | `.agents/skills/` | `~/.agents/skills/` |
 
-Cursor also loads Claude and Codex skill folders. Codex documents the paths in the table ([Build skills](https://developers.openai.com/codex/skills)). Cursor documents both of its paths ([Agent Skills](https://cursor.com/docs/skills)). The skills CLI writes a Cursor or Codex project install to `.agents/skills/`, a Claude Code project install to `.claude/skills/`, and a global Cursor install to `~/.cursor/skills/`.
+Cursor also loads Claude and Codex skill folders. Codex documents the paths in the table ([Build skills](https://developers.openai.com/codex/skills)). Cursor documents both of its paths ([Agent Skills](https://cursor.com/docs/skills)). The skills CLI writes a project install for Cursor and Codex to `.agents/skills/`, and a Claude Code project install to `.claude/skills/`. A global install for Cursor or Codex lands in `~/.agents/skills/`. A global Claude Code install lands in `~/.claude/skills/`. Cursor also reads `.cursor/skills/` and `~/.cursor/skills/`.
 
 ## Install the plugin
 

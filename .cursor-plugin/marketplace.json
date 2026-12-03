@@ -1,16 +1,16 @@
 {
-  "name": "intelligent-objects-agent-skills",
+  "name": "intelligent-objects",
   "owner": {
     "name": "Intelligent Objects"
   },
   "metadata": {
-    "description": "Answer-first reply style for coding agents."
+    "description": "Intelligent Objects agent skills."
   },
   "plugins": [
     {
-      "name": "agent-skills",
-      "source": ".",
-      "description": "Answer-first reply style for coding agents."
+      "name": "intelligent-objects-agent-skills",
+      "source": "./",
+      "description": "Answer-first reply style for coding agents. Open with the answer, one idea per line, one question at the end."
     }
   ]
 }

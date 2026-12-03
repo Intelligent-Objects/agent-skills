@@ -4,5 +4,6 @@
   "version": "1.0.0",
   "description": "Answer-first reply style for coding agents. Open with the answer, one idea per line, one question at the end.",
   "license": "MIT",
+  "logo": "assets/readme/io-mark-on-light.svg",
   "skills": "./skills/"
 }

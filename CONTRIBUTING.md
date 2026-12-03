@@ -27,6 +27,6 @@ Files under `assets/` are trademarks of Intelligent Objects. Do not recolor or r
 
 ## README header
 
-A public README opens with the mark, the title, one tagline, then the hero and the badges. A skill README uses the same mark and skips the hero. The steps and the files are in [`docs/readme-standard.md`](docs/readme-standard.md).
+A public README opens with the hero image, then the badges. Do not put a logo or a heading above the hero. The steps are in [`docs/readme-standard.md`](docs/readme-standard.md).
 
 This project is not affiliated with Cursor, Anthropic, or OpenAI.

@@ -1,20 +1,5 @@
 <p align="center">
-  <a href="https://github.com/Intelligent-Objects">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/io-mark-on-dark.svg">
-      <img alt="Intelligent Objects" src="assets/readme/io-mark-on-light.svg" width="64" height="64">
-    </picture>
-  </a>
-</p>
-
-<h1 align="center">Answer first.</h1>
-
-<p align="center"><code>reply-style</code></p>
-
-<p align="center">One idea per line. One question at the end.</p>
-
-<p align="center">
-  <img alt="Before and after reply-style. The card headline is Answer first." src="assets/social-card-before-after-1920x1080-v3c.png" width="880">
+  <img alt="reply-style, from Intelligent Objects. The headline is Answer first. The card shows the same reply before and after." src="assets/social-card-before-after-1920x1080-v3c.png" width="880">
 </p>
 
 <p align="center">

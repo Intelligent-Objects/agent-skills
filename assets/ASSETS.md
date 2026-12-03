@@ -9,8 +9,7 @@ Brand files for this repository.
 | `io-mark-teal-00CFC8.svg` | Teal mark on a black artboard. |
 | `io-mark-teal-00CFC8.png` | Teal mark on a black square. |
 | `io-mark-light-white.svg` | White mark on a black artboard. |
-| `readme/io-mark-on-light.svg` | README header, light mode. Teal mark, no artboard. |
-| `readme/io-mark-on-dark.svg` | README header, dark mode. White mark, no artboard. |
+| `readme/io-mark-on-light.svg` | Plugin logo. Teal mark, no artboard. |
 | `io-wordmark-teal-00CFC8.svg` | Teal wordmark on a dark artboard. |
 | `io-wordmark-light-white.svg` | White wordmark on a dark artboard. |
 | `io-wordmark-dark-bw.svg` | White wordmark on a dark artboard. |

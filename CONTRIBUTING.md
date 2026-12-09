@@ -11,6 +11,8 @@ Thanks for improving these skills.
 5. Add a row to the skills table in `README.md` and a line to `CHANGELOG.md`.
 6. Open a pull request.
 
+PR titles and descriptions must not reference internal tickets or agent links.
+
 ## Code of conduct
 
 This project uses [Contributor Covenant 2.1](CODE_OF_CONDUCT.md). Report conduct issues to the contact in that file.

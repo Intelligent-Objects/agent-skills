@@ -10,9 +10,7 @@
     {
       "name": "intelligent-objects-agent-skills",
       "source": "./",
-      "description": "reply-style for coding agents. Answer first, one idea per line, one question at the end.",
-      "homepage": "https://github.com/Intelligent-Objects/agent-skills",
-      "repository": "https://github.com/Intelligent-Objects/agent-skills"
+      "description": "reply-style for coding agents. Answer first, one idea per line, one question at the end."
     }
   ]
 }

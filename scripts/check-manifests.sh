@@ -68,17 +68,26 @@ for skill in skills:
         fail(f"{rel}: missing frontmatter")
     found = None
     in_metadata = False
+    child_indent = None
     for line in lines[1:]:
         if line.strip() == "---":
             break
-        if line.startswith("metadata:"):
-            in_metadata = True
+        if not in_metadata:
+            if line.startswith("metadata:"):
+                in_metadata = True
             continue
-        indented = line[:1] in (" ", "\t")
-        if in_metadata and indented and line.strip().startswith("version:"):
-            found = line.split(":", 1)[1].strip().strip("\"'")
-        elif in_metadata and line and not indented:
-            in_metadata = False
+        if line.strip() == "":
+            continue
+        indent = len(line) - len(line.lstrip(" \t"))
+        if indent == 0:
+            break
+        if child_indent is None:
+            child_indent = indent
+        if indent != child_indent:
+            continue
+        key, _, raw_value = line.strip().partition(":")
+        if key == "version":
+            found = raw_value.strip().strip("\"'")
     if not found:
         fail(f"{rel}: missing metadata.version")
     if found != version:

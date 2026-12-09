@@ -99,7 +99,7 @@ The full instructions are in [`skills/reply-style/SKILL.md`](skills/reply-style/
 
 ## Contributing
 
-See [`CONTRIBUTING.md`](CONTRIBUTING.md), [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md), and [`SECURITY.md`](SECURITY.md). Pull requests run the public guardrail, the skill frontmatter check, and a Markdown lint.
+See [`CONTRIBUTING.md`](CONTRIBUTING.md), [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md), and [`SECURITY.md`](SECURITY.md). Pull requests run the public guardrail, the skill frontmatter check, the manifest check, and a Markdown lint.
 
 ## License and trademarks
 

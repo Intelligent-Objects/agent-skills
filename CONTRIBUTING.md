@@ -11,6 +11,8 @@ Thanks for improving these skills.
 5. Add a row to the skills table in `README.md` and a line to `CHANGELOG.md`.
 6. Open a pull request.
 
+PR titles and descriptions must not reference internal tickets or agent links.
+
 ## Code of conduct
 
 This project uses [Contributor Covenant 2.1](CODE_OF_CONDUCT.md). Report conduct issues to the contact in that file.
@@ -27,11 +29,13 @@ Pull requests and pushes to `main` run these commands from the repository root:
 bash scripts/check-public.sh
 bash scripts/check-public.sh --self-test
 bash scripts/check-frontmatter.sh
+bash scripts/check-manifests.sh
 npx --yes markdownlint-cli2@0.17.2 "**/*.md"
 ```
 
 - `scripts/check-public.sh` rejects email addresses, machine nicknames, hosted-backend names, and agent or ticket identifiers. The self-test checks that those rules fire. The published conduct contact is the one address that check allows.
 - `scripts/check-frontmatter.sh` checks each skill against the [Agent Skills specification](https://agentskills.io/specification). It needs Python 3 and [PyYAML](https://pypi.org/project/PyYAML/).
+- `scripts/check-manifests.sh` checks that `name`, `version`, `description`, and `license` match in `plugin.json`, `.claude-plugin/plugin.json`, `.cursor-plugin/plugin.json`, and `.codex-plugin/plugin.json`, and that each skill's `metadata.version` matches that version. It needs Python 3.
 - `markdownlint-cli2` lints Markdown.
 
 A green run does not prove the tree is free of secrets. Read the diff before merging.

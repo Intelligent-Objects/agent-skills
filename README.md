@@ -1,15 +1,19 @@
 <p align="center">
-  <img alt="reply-style, from Intelligent Objects. The headline is Answer first. The card shows the same reply before and after." src="assets/social-card-before-after-1920x1080-v3c.png" width="880">
+  <img alt="reply-style, from Intelligent Objects. The headline is Answer first. The card shows an example reply before and after." src="assets/social-card-before-after-1920x1080-v3c.png" width="880">
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-14b8a6?style=flat&amp;labelColor=111111"></a>
-  <a href="#where-a-copy-goes"><img alt="Works with Cursor" src="https://img.shields.io/badge/Cursor-works%20with-14b8a6?style=flat&amp;labelColor=111111"></a>
-  <a href="#where-a-copy-goes"><img alt="Works with Claude Code" src="https://img.shields.io/badge/Claude%20Code-works%20with-14b8a6?style=flat&amp;labelColor=111111"></a>
-  <a href="#where-a-copy-goes"><img alt="Works with Codex" src="https://img.shields.io/badge/Codex-works%20with-14b8a6?style=flat&amp;labelColor=111111"></a>
+  Example reply. The launch notes on the card are illustrative.
 </p>
 
-Open-source skills for coding agents. Each skill is one folder with a `SKILL.md`. Start with [reply-style](skills/reply-style/SKILL.md).
+<p align="center">
+  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-00d0c9?style=flat&amp;labelColor=111111"></a>
+  <a href="#where-a-copy-goes"><img alt="Works with Cursor" src="https://img.shields.io/badge/Cursor-works%20with-00d0c9?style=flat&amp;labelColor=111111"></a>
+  <a href="#where-a-copy-goes"><img alt="Works with Claude Code" src="https://img.shields.io/badge/Claude%20Code-works%20with-00d0c9?style=flat&amp;labelColor=111111"></a>
+  <a href="#where-a-copy-goes"><img alt="Works with Codex" src="https://img.shields.io/badge/Codex-works%20with-00d0c9?style=flat&amp;labelColor=111111"></a>
+</p>
+
+Open-source skills for coding agents. **reply-style** makes an agent answer first, keep one idea per line, and ask at most one question at the end. [Read the skill](skills/reply-style/SKILL.md).
 
 ## Install
 
@@ -21,7 +25,9 @@ npx skills add Intelligent-Objects/agent-skills --skill reply-style
 
 Needs Node.js 22.20 or later. Add `-g` for every project on this machine. Add `-a cursor`, `-a claude-code`, or `-a codex` to pick an agent. The command is the [skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md).
 
-Verified with the skills CLI for Cursor, Claude Code, and Codex (project and global, `--copy`), and with Claude Code 2.1.337 (`plugin validate`, then installing `intelligent-objects-agent-skills@intelligent-objects` from this folder).
+Verified with the skills CLI for Cursor, Claude Code, and Codex (project and global, `--copy`), and with Claude Code 2.1.337 (`plugin validate`, then installing `intelligent-objects-agent-skills@intelligent-objects` from a local clone).
+
+Changes are listed in [`CHANGELOG.md`](CHANGELOG.md). To update a copy you already installed, rerun the install command.
 
 ## Where a copy goes
 
@@ -33,9 +39,9 @@ Copy `skills/reply-style` into one directory the agent already scans. The folder
 | Claude Code | `.claude/skills/` | `~/.claude/skills/` |
 | Codex | `.agents/skills/` | `~/.agents/skills/` |
 
-Cursor also loads Claude and Codex skill folders. Codex documents the paths in the table ([Build skills](https://developers.openai.com/codex/skills)). Cursor documents both of its paths ([Agent Skills](https://cursor.com/docs/skills)). The skills CLI writes a project install for Cursor and Codex to `.agents/skills/`, and a Claude Code project install to `.claude/skills/`. A global install for Cursor or Codex lands in `~/.agents/skills/`. A global Claude Code install lands in `~/.claude/skills/`. Cursor also reads `.cursor/skills/` and `~/.cursor/skills/`.
+Cursor also loads Claude and Codex skill folders. Codex documents these paths ([Build skills](https://developers.openai.com/codex/skills)); Cursor documents both of its paths ([Agent Skills](https://cursor.com/docs/skills)).
 
-## Install the plugin
+## Install the Claude Code plugin
 
 Claude Code, from a shell:
 
@@ -48,6 +54,8 @@ The marketplace name and the plugin name come from [`.claude-plugin/marketplace.
 
 ## Examples
 
+The card above and the replies in this section are examples.
+
 | You say | Skill that fires | What you get |
 | --- | --- | --- |
 | How did the job go? | `reply-style` | The result on the first line, then one fact per line |
@@ -56,11 +64,13 @@ The marketplace name and the plugin name come from [`.claude-plugin/marketplace.
 
 ### Status update
 
-### Before
+Example reply.
+
+#### Before
 
 > I looked through the notes, and I can confirm the job finished cleanly, so there is nothing else to do unless you want a walkthrough.
 
-### After
+#### After
 
 **The job finished cleanly.**
 
@@ -89,7 +99,7 @@ The full instructions are in [`skills/reply-style/SKILL.md`](skills/reply-style/
 
 ## Contributing
 
-See [`CONTRIBUTING.md`](CONTRIBUTING.md), [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md), and [`SECURITY.md`](SECURITY.md). The README header standard is [`docs/readme-standard.md`](docs/readme-standard.md). Pull requests run the public guardrail, the skill frontmatter check, and a Markdown lint.
+See [`CONTRIBUTING.md`](CONTRIBUTING.md), [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md), and [`SECURITY.md`](SECURITY.md). Pull requests run the public guardrail, the skill frontmatter check, and a Markdown lint.
 
 ## License and trademarks
 

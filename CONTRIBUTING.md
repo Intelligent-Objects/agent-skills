@@ -34,7 +34,7 @@ npx --yes markdownlint-cli2@0.17.2 "**/*.md"
 - `scripts/check-frontmatter.sh` checks each skill against the [Agent Skills specification](https://agentskills.io/specification). It needs Python 3 and [PyYAML](https://pypi.org/project/PyYAML/).
 - `markdownlint-cli2` lints Markdown.
 
-A green run does not prove the tree is free of secrets. Read the diff before publishing.
+A green run does not prove the tree is free of secrets. Read the diff before merging.
 
 ## Brand assets
 

@@ -1,13 +1,12 @@
 # Changelog
 
-## 1.0.0 - 2026-12-02
+All notable changes to this project are documented in this file.
 
-### reply-style
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-- Renamed from chat-reply-style.
-- First public release. Answer first, one idea per line, one signpost emoji, and at most one question at the end.
-- Description states what the skill does and when to use it.
-- Install paths match the current Cursor, Claude Code, and Codex directories.
-- Claude Code marketplace manifest, and a portable `plugin.json`.
-- Repository README opens with the hero image. The header standard is `docs/readme-standard.md`.
-- Badges are the MIT license and the three verified agent installs.
+## [1.0.0] - 2026-12-02
+
+### Added
+
+- reply-style formats chat replies and agent summaries. The answer comes first, each line is one idea, one emoji may start a line, and there is at most one question at the end.

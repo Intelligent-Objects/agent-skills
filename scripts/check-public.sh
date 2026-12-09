@@ -24,6 +24,8 @@ email = re.compile(
     + r"\."
     + r"[A-Za-z]{2,}"
 )
+# Published community contact. Any other address still fails.
+published_contact = "hello" + "@" + "intelligentobjects.io"
 machine = re.compile("mac" + r"\s+" + "mini", re.IGNORECASE)
 hosted = re.compile("fire" + "base", re.IGNORECASE)
 tracker_name = "lin" + "ear"
@@ -60,11 +62,19 @@ binary_suffixes = {
 }
 
 
+def email_hit(line):
+    return any(match != published_contact for match in email.findall(line))
+
+
 def scan_text(label, text):
     hits = []
     for number, line in enumerate(text.splitlines(), 1):
         for name, pattern in rules:
-            if pattern.search(line):
+            if name == "email":
+                matched = email_hit(line)
+            else:
+                matched = pattern.search(line)
+            if matched:
                 hits.append(f"{label}:{number}: {name}")
                 break
     return hits
@@ -94,6 +104,12 @@ def scan_tree():
 def self_test():
     samples = [
         ("email", "user" + "@" + "example.com", True),
+        ("public-contact", published_contact, False),
+        (
+            "public-contact-plus-other",
+            published_contact + " " + "user" + "@" + "example.com",
+            True,
+        ),
         ("machine", "Mac" + " mini", True),
         ("hosted-backend", "fire" + "base", True),
         ("tracker", "lin" + "ear.app/team", True),

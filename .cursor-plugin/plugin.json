@@ -4,6 +4,8 @@
   "version": "1.0.0",
   "description": "reply-style for coding agents. Answer first, one idea per line, one question at the end.",
   "license": "MIT",
+  "homepage": "https://github.com/Intelligent-Objects/agent-skills",
+  "repository": "https://github.com/Intelligent-Objects/agent-skills",
   "logo": "assets/readme/io-mark-on-light.svg",
   "skills": "./skills/"
 }

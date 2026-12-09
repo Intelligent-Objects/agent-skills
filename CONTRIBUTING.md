@@ -11,13 +11,28 @@ Thanks for improving these skills.
 5. Add a row to the skills table in `README.md` and a line to `CHANGELOG.md`.
 6. Open a pull request.
 
+## Code of conduct
+
+This project uses [Contributor Covenant 2.1](CODE_OF_CONDUCT.md). Report conduct issues to the contact in that file.
+
+## Security
+
+Report a vulnerability through a [private security advisory](https://github.com/Intelligent-Objects/agent-skills/security/advisories/new). See [`SECURITY.md`](SECURITY.md). Supported versions and the response time are in that file.
+
 ## What continuous integration runs
 
-Pull requests and pushes to `main` run three checks:
+Pull requests and pushes to `main` run these commands from the repository root:
 
-- `scripts/check-public.sh` rejects email addresses, machine nicknames, hosted-backend names, and agent or ticket identifiers. `scripts/check-public.sh --self-test` checks that those rules fire.
+```bash
+bash scripts/check-public.sh
+bash scripts/check-public.sh --self-test
+bash scripts/check-frontmatter.sh
+npx --yes markdownlint-cli2@0.17.2 "**/*.md"
+```
+
+- `scripts/check-public.sh` rejects email addresses, machine nicknames, hosted-backend names, and agent or ticket identifiers. The self-test checks that those rules fire. The published conduct contact is the one address that check allows.
 - `scripts/check-frontmatter.sh` checks each skill against the [Agent Skills specification](https://agentskills.io/specification). It needs Python 3 and [PyYAML](https://pypi.org/project/PyYAML/).
-- `npx markdownlint-cli2` lints Markdown.
+- `markdownlint-cli2` lints Markdown.
 
 A green run does not prove the tree is free of secrets. Read the diff before publishing.
 

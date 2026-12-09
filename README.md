@@ -19,7 +19,9 @@ From the project where you want the skill:
 npx skills add Intelligent-Objects/agent-skills --skill reply-style
 ```
 
-Needs Node.js 22.20 or later. Add `-g` for every project on this machine. Add `-a cursor`, `-a claude-code`, or `-a codex` to pick an agent. The command is the [skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md). It works when the account running it can read this repository.
+Needs Node.js 22.20 or later. Add `-g` for every project on this machine. Add `-a cursor`, `-a claude-code`, or `-a codex` to pick an agent. The command is the [skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md).
+
+Verified with the skills CLI for Cursor, Claude Code, and Codex (project and global, `--copy`), and with Claude Code 2.1.337 (`plugin validate`, then installing `intelligent-objects-agent-skills@intelligent-objects` from this folder).
 
 ## Where a copy goes
 
@@ -67,43 +69,13 @@ The marketplace name and the plugin name come from [`.claude-plugin/marketplace.
 
 Want a walkthrough?
 
-### Bug explanation
-
-### Before
-
-> I traced the failure, and the build stopped because the lockfile is out of date, so updating the lockfile and rerunning the install should clear it, unless you want me to open the log.
-
-### After
-
-**The build stopped because the lockfile is out of date.**
-
-- 🔍 The install log points at the lockfile
-- 🔧 Update the lockfile and rerun the install
-
-Want the log excerpt?
-
-### Yes or no
-
-### Before
-
-> Given the tradeoff, I think we should ship it, since the remaining items are copy tweaks and we can do those after release, but only if you are comfortable with that.
-
-### After
-
-**Yes. Ship it.**
-
-- 📦 What is left is copy
-- ⏭️ Those edits can follow the release
-
-Comfortable shipping with the copy still open?
-
-More copies live in [`skills/reply-style/examples.md`](skills/reply-style/examples.md).
+The other replies are in [`skills/reply-style/examples.md`](skills/reply-style/examples.md).
 
 ## The rules
 
 - Open with the answer. Bold that line only when more follows.
 - One idea per line.
-- One emoji, as a signpost, and never on an error.
+- One meaningful emoji at the start of a line, and only when the words still make sense without it. Never on errors or failures. Those stay plain, or use ❌ or ⚠️ alone.
 - One question, at the end, or none.
 - Spoken replies stay plain.
 
@@ -117,7 +89,7 @@ The full instructions are in [`skills/reply-style/SKILL.md`](skills/reply-style/
 
 ## Contributing
 
-See [`CONTRIBUTING.md`](CONTRIBUTING.md). The README header standard is [`docs/readme-standard.md`](docs/readme-standard.md). Pull requests run the public guardrail, the skill frontmatter check, and a Markdown lint.
+See [`CONTRIBUTING.md`](CONTRIBUTING.md), [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md), and [`SECURITY.md`](SECURITY.md). The README header standard is [`docs/readme-standard.md`](docs/readme-standard.md). Pull requests run the public guardrail, the skill frontmatter check, and a Markdown lint.
 
 ## License and trademarks
 

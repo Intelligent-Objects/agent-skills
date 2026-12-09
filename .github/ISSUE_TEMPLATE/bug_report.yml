@@ -1,0 +1,29 @@
+name: Bug report
+description: A skill produced the wrong reply shape.
+title: "skill: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Paste the reply, with anything private removed.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Agent
+      options:
+        - Cursor
+        - Claude Code
+        - Codex
+        - Other
+    validations:
+      required: true

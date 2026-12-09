@@ -1,0 +1,14 @@
+{
+  "name": "intelligent-objects-agent-skills",
+  "displayName": "Intelligent Objects agent skills",
+  "version": "1.0.0",
+  "description": "reply-style for coding agents. Answer first, one idea per line, one question at the end.",
+  "license": "MIT",
+  "author": {
+    "name": "Intelligent Objects",
+    "url": "https://github.com/Intelligent-Objects"
+  },
+  "homepage": "https://github.com/Intelligent-Objects/agent-skills",
+  "repository": "https://github.com/Intelligent-Objects/agent-skills",
+  "skills": "./skills/"
+}

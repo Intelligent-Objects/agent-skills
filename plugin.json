@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "intelligent-objects-agent-skills",
+  "version": "1.0.0",
+  "description": "reply-style for coding agents. Answer first, one idea per line, one question at the end.",
+  "license": "MIT",
+  "author": {
+    "name": "Intelligent Objects",
+    "url": "https://github.com/Intelligent-Objects"
+  },
+  "homepage": "https://github.com/Intelligent-Objects/agent-skills",
+  "repository": "https://github.com/Intelligent-Objects/agent-skills",
+  "keywords": ["agent-skills", "reply-style", "chat", "messages", "writing-style"]
+}

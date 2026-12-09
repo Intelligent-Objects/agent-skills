@@ -38,7 +38,7 @@ npx --yes markdownlint-cli2@0.17.2 "**/*.md"
 - `scripts/check-manifests.sh` checks that `name`, `version`, `description`, and `license` match in `plugin.json`, `.claude-plugin/plugin.json`, `.cursor-plugin/plugin.json`, and `.codex-plugin/plugin.json`, and that each skill's `metadata.version` matches that version. It needs Python 3.
 - `markdownlint-cli2` lints Markdown.
 
-A green run does not prove the tree is free of secrets. Read the diff before publishing.
+A green run does not prove the tree is free of secrets. Read the diff before merging.
 
 ## Brand assets
 

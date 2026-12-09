@@ -16,3 +16,5 @@ Brand files for this repository.
 | `make_cards.py` | Regenerates the before/after cards. Needs Pillow, a headless Chrome, and the Inter Tight variable font. Set `CARD_FONT` to that font file. |
 
 The cards use `#00D0C9` as the accent. Do not recolor the logo files. See `NOTICE`.
+
+<!-- path-filter probe -->

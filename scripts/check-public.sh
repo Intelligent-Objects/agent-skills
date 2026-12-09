@@ -148,5 +148,5 @@ if failures:
     sys.exit(1)
 
 print("Public guardrail matched no email addresses, machine nicknames, hosted-backend names, or agent or ticket identifiers.")
-print("This scan does not prove the tree is free of secrets. Review the diff before publishing.")
+print("This scan does not prove the tree is free of secrets. Review the diff before merging.")
 PY

@@ -40,6 +40,20 @@ npx --yes markdownlint-cli2@0.17.2 "**/*.md"
 
 A green run does not prove the tree is free of secrets. Read the diff before merging.
 
+## Release
+
+Bump `version` to the same value in these five places. `scripts/check-manifests.sh` fails when they disagree.
+
+- `plugin.json`
+- `.claude-plugin/plugin.json`
+- `.cursor-plugin/plugin.json`
+- `.codex-plugin/plugin.json`
+- `metadata.version` in each `skills/*/SKILL.md`
+
+Claude Code pins plugin users to the `version` in `.claude-plugin/plugin.json` until that string changes ([release a new version](https://code.claude.com/docs/en/plugins/host-marketplace)). Keep `version` out of `.claude-plugin/marketplace.json` and `.cursor-plugin/marketplace.json`. A second `version` on the Claude marketplace entry makes `claude plugin validate` warn, and the manifest value is the one that pins users.
+
+Write the notes in `CHANGELOG.md` under `[Unreleased]`. When you release, move them under a heading for the new version, date that heading the day you tag, and tag the commit on `main` with the same version.
+
 ## Brand assets
 
 Files under `assets/` are trademarks of Intelligent Objects. Do not recolor or redraw the logos. See `NOTICE`.

@@ -27,7 +27,15 @@ Needs Node.js 22.20 or later. Add `-g` for every project on this machine. Add `-
 
 Verified with the skills CLI for Cursor, Claude Code, and Codex (project and global, `--copy`), and with Claude Code 2.1.337 (`plugin validate`, then installing `intelligent-objects-agent-skills@intelligent-objects` from a local clone).
 
-Changes are listed in [`CHANGELOG.md`](CHANGELOG.md). To update a copy you already installed, rerun the install command.
+Changes are listed in [`CHANGELOG.md`](CHANGELOG.md).
+
+Update a skills CLI copy:
+
+```bash
+npx skills update
+```
+
+Add `-g` when you installed with `-g`. The command is the [skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md).
 
 ## Where a copy goes
 
@@ -50,7 +58,15 @@ claude plugin marketplace add Intelligent-Objects/agent-skills
 claude plugin install intelligent-objects-agent-skills@intelligent-objects
 ```
 
-The marketplace name and the plugin name come from [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) and [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json). Cursor's manifest is [`.cursor-plugin/plugin.json`](.cursor-plugin/plugin.json). Codex keeps a compatibility manifest at [`.codex-plugin/plugin.json`](.codex-plugin/plugin.json). The portable manifest is [`plugin.json`](plugin.json) at the repository root ([package your plugin](https://developers.openai.com/plugins/build/plugins)).
+Update that plugin:
+
+```bash
+claude plugin update intelligent-objects-agent-skills@intelligent-objects
+```
+
+The marketplace name and the plugin name come from [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) and [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json). Cursor's manifest is [`.cursor-plugin/plugin.json`](.cursor-plugin/plugin.json), with [`.cursor-plugin/marketplace.json`](.cursor-plugin/marketplace.json) beside it. Codex keeps a compatibility manifest at [`.codex-plugin/plugin.json`](.codex-plugin/plugin.json). The portable manifest is [`plugin.json`](plugin.json) at the repository root ([package your plugin](https://developers.openai.com/plugins/build/plugins)).
+
+The `.cursor-plugin/` files are for the Cursor marketplace and team import only, and `.codex-plugin/plugin.json` is for Codex marketplace listing and team import. A Cursor user on their own installs with the skills CLI, or by copying the folder in [Where a copy goes](#where-a-copy-goes).
 
 ## Examples
 
